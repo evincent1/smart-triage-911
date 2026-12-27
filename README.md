@@ -20,6 +20,9 @@ Python in DataCamp DataLab, NetworkX, Matplotlib, Requests, geopy, an IP-based l
 ## Technical evidence
 | File | What it is |
 |---|---|
+| [Executive presentation (PDF, 7 slides)](smarttriage911-executive-presentation.pdf) | Separates proposed capabilities from what was built |
+| [smarttriage911_original_sanitized.ipynb](smarttriage911_original_sanitized.ipynb) | Original notebook; location output redacted, status note added |
+| [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md) | What is implemented vs proposed |
 | [triage_excerpts.py](triage_excerpts.py) | Lightly trimmed excerpts from the original notebook |
 | [original-output-triage-graph.jpg](original-output-triage-graph.jpg) | Saved notebook output: triage flow graph |
 | [original-output-location-steps.png](original-output-location-steps.png) | Saved notebook output: location lookup steps |

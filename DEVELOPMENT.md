@@ -36,7 +36,7 @@ Cross-cutting: security, privacy, accessibility, AI oversight, audit logging. Th
 | FR-09 to FR-11 | Alerts, multilingual, offline | Not built |
 
 ## Running the excerpts
-These are excerpts, not the full notebook. Menu code is not included, and only two of the five sample resources are shown.
+These are excerpts. The full notebook is [smarttriage911_original_sanitized.ipynb](smarttriage911_original_sanitized.ipynb). Menu code is not included, and only two of the five sample resources are shown.
 
 1. `pip install -r requirements.txt` (versions were not recorded in the original work, so none are pinned)
 2. In a notebook, run the cell definitions, then call `triage_assessment()`.
