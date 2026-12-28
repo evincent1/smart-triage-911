@@ -1,0 +1,6 @@
+line-length = 120
+# The original notebook is preserved unchanged and is not linted.
+extend-exclude = ["*.ipynb"]
+
+[lint]
+select = ["E", "F", "W", "B", "S"]

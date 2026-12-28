@@ -1,6 +1,12 @@
 # SmartTriage911
 
+| Type | Status | Data | Public release |
+|---|---|---|---|
+| Academic project | Academic simulation | Sample values | **Excluded** pending safety review |
+
 **Academic, rule-based simulation. It is not a clinically validated emergency response system and not a trained AI model. It does not connect to 911 or any emergency service. In an emergency, call 911.**
+
+**Not intended for real emergency or clinical use. Excluded from public release pending a safety review.**
 
 ## Overview and objectives
 An academic concept for a mobile app that helps people find emergency help when the 911 system is disrupted, with a Python simulation of its back-end logic. Built for MAN 6581 Project Management, University of North Florida, Spring 2025, by a team of three.
@@ -23,7 +29,7 @@ Python in DataCamp DataLab, NetworkX, Matplotlib, Requests, geopy, an IP-based l
 | [Executive presentation (PDF, 7 slides)](smarttriage911-executive-presentation.pdf) | Separates proposed capabilities from what was built |
 | [smarttriage911_original_sanitized.ipynb](smarttriage911_original_sanitized.ipynb) | Original notebook; location output redacted, status note added |
 | [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md) | What is implemented vs proposed |
-| [triage_excerpts.py](triage_excerpts.py) | Lightly trimmed excerpts from the original notebook |
+| [triage_excerpts.py](triage_excerpts.py) | Lightly trimmed excerpts from the original notebook, with a request timeout added |
 | [original-output-triage-graph.jpg](original-output-triage-graph.jpg) | Saved notebook output: triage flow graph |
 | [original-output-location-steps.png](original-output-location-steps.png) | Saved notebook output: location lookup steps |
 | [DEVELOPMENT.md](DEVELOPMENT.md) | Design, diagrams, requirement status, run notes |
