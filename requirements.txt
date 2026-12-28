@@ -1,5 +1,6 @@
-matplotlib
-networkx
-requests
-geopy
-ipython
+matplotlib==3.11.2
+networkx==3.7
+requests==2.34.2
+geopy==2.5.0
+ipython==9.19.1
+pillow==13.0.0  # CVE-2026-137940: fix is 13.1.0, not yet available; ImageMath is not used here

@@ -1,5 +1,6 @@
 """SmartTriage911: lightly trimmed excerpts from the original DataCamp notebook.
-Academic rule-based simulation. NOT for real emergencies. In an emergency, call 911."""
+Academic rule-based simulation. NOT for real emergency or clinical use. In an emergency, call 911.
+Known unsafe gap: phrases outside the keyword list are labeled non-urgent, and negation is ignored."""
 import matplotlib.pyplot as plt
 import networkx as nx
 import requests
@@ -41,7 +42,7 @@ emergency_resources = {
 
 
 def get_user_location():
-    response = requests.get('https://ipinfo.io/')  # sends your IP to a third party
+    response = requests.get('https://ipinfo.io/', timeout=5)  # sends your IP to a third party
     data = response.json()
     if 'loc' in data:
         lat, lon = map(float, data['loc'].split(','))
