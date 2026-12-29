@@ -1,6 +1,10 @@
 # Presentation
 
-SmartTriage911: academic concept. Proposed AI, emergency communication and HIPAA-related capabilities are not implemented.
+SmartTriage911: a 10-slide concept and simulation case study. Not an emergency service; in an emergency, call 911.
 
-- [PowerPoint (editable)](smarttriage911-executive-presentation.pptx)
-- [PDF](smarttriage911-executive-presentation.pdf)
+- [PowerPoint (editable)](smart-triage-911-presentation.pptx)
+- [PDF](smart-triage-911-presentation.pdf)
+
+Design: GitHub Project Presentation Master Template (Onyx, Azure, Deep Azure, Steel Gray; Inter Tight headlines, Inter body). Install both fonts from Google Fonts for exact rendering of the PowerPoint file.
+
+Deck built with AI assistance in December 2026. Earlier versions of the deck remain in the repository's commit history.

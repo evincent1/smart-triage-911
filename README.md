@@ -20,7 +20,7 @@ Python in DataCamp DataLab, NetworkX, Matplotlib, Requests, geopy, an IP-based l
 ## Technical evidence
 | File | What it is |
 |---|---|
-| [Executive presentation (PDF, 7 slides)](smarttriage911-executive-presentation.pdf) | Separates proposed capabilities from what was built |
+| [Presentation (PDF, 10 slides)](presentations/smart-triage-911-presentation.pdf) | Separates proposed capabilities from what was built |
 | [smarttriage911_original_sanitized.ipynb](smarttriage911_original_sanitized.ipynb) | Original notebook; location output redacted, status note added |
 | [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md) | What is implemented vs proposed |
 | [triage_excerpts.py](triage_excerpts.py) | Lightly trimmed excerpts from the original notebook |
@@ -39,7 +39,6 @@ Read `triage_excerpts.py` alongside DEVELOPMENT.md. To run the excerpts, see "Ru
 - AI-assisted coding gets an idea running fast. Name the technique honestly: rules are not a model. Test data has to match the real world. A working back end is the start, not the finish.
 
 ## Links
-- [Executive presentation (7 slides, Canva)](https://canva.link/kenlu0a4p40qdwp)
 - [Original DataCamp workspace](https://www.datacamp.com/datalab/w/191a7772-7989-4244-a331-36d8b0c1e7ac) (viewable by anyone with the link)
 
 ---
@@ -48,4 +47,4 @@ This documentation was organized with AI assistance (Claude) in December 2026 fr
 
 ## Presentation files
 
-[PowerPoint](presentations/smarttriage911-executive-presentation.pptx) | [PDF](presentations/smarttriage911-executive-presentation.pdf) | [Folder](presentations/)
+[PowerPoint](presentations/smart-triage-911-presentation.pptx) | [PDF](presentations/smart-triage-911-presentation.pdf) | [Folder](presentations/)
