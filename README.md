@@ -20,13 +20,29 @@ Python in DataCamp DataLab, NetworkX, Matplotlib, Requests, geopy, an IP-based l
 ## Technical evidence
 | File | What it is |
 |---|---|
-| [Presentation (PDF, 10 slides)](presentations/smart-triage-911-presentation.pdf) | Separates proposed capabilities from what was built |
+| [Presentation (PDF, 11 slides)](presentations/smart-triage-911-presentation.pdf) | Separates proposed capabilities from what was built |
 | [smarttriage911_original_sanitized.ipynb](smarttriage911_original_sanitized.ipynb) | Original notebook; location output redacted, status note added |
 | [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md) | What is implemented vs proposed |
 | [triage_excerpts.py](triage_excerpts.py) | Lightly trimmed excerpts from the original notebook |
 | [original-output-triage-graph.jpg](original-output-triage-graph.jpg) | Saved notebook output: triage flow graph |
 | [original-output-location-steps.png](original-output-location-steps.png) | Saved notebook output: location lookup steps |
 | [DEVELOPMENT.md](DEVELOPMENT.md) | Design, diagrams, requirement status, run notes |
+| [docs/architecture/](docs/architecture/) | Process maps, conceptual architecture and technical design document (see below) |
+
+## Architecture and technical documentation
+Business process maps and a technical design document for the proposed design. The **current-state workflow is an illustrative, hypothetical model** and was not validated. The Python rule simulation is shown as an academic decision-support proof of concept, not an operational emergency response system. Every item is labeled implemented or proposed, consistent with [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md).
+
+| Item | File |
+|---|---|
+| Technical design document | [Technical-Design-Document.md](docs/architecture/Technical-Design-Document.md) |
+| Diagram pack | [PDF](docs/architecture/Architecture-Diagrams.pdf) \| [PowerPoint](docs/architecture/Architecture-Diagrams.pptx) |
+| Current-state workflow (AS-IS, illustrative) | [PNG](docs/architecture/Current-State-Workflow.png) |
+| Future-state workflow (TO-BE) | [PNG](docs/architecture/Future-State-Workflow.png) |
+| Current vs future state | [PNG](docs/architecture/Current-vs-Future-State.png) |
+| Conceptual technical architecture | [PNG](docs/architecture/Conceptual-Technical-Architecture.png) |
+| Editable Mermaid sources | [docs/architecture/](docs/architecture/) (`src-*.mmd`) |
+
+![Conceptual technical architecture](docs/architecture/Conceptual-Technical-Architecture.png)
 
 ## How to review or run
 Read `triage_excerpts.py` alongside DEVELOPMENT.md. To run the excerpts, see "Running the excerpts" in DEVELOPMENT.md.

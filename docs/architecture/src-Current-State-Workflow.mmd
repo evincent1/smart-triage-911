@@ -1,0 +1,46 @@
+%% SmartTriage911: Current-State Workflow (AS-IS)
+
+flowchart LR
+  subgraph L0["Person needing help"]
+    direction LR
+    a1(["Emergency occurs"])
+    a2["Call 911 by phone"]
+    a3{"911 line available? [R4]"}
+    a11(["Delay, or no help reached"])
+  end
+  subgraph L1["Family, bystanders and other channels"]
+    direction LR
+    a8["Retry, or ask others to call or search"]
+    a9["Look up a number or facility by phone or web [R2]"]
+    a10{"Help reached?"}
+  end
+  subgraph L2["911 call center (dispatch)"]
+    direction LR
+    a4["Dispatcher asks questions by voice [R1]"]
+    a5["Location and need confirmed verbally [R3]"]
+    a6["Dispatcher judges and dispatches"]
+  end
+  subgraph L3["Responders"]
+    direction LR
+    a7(["Responders dispatched"])
+  end
+  a1 --> a2
+  a2 --> a3
+  a3 -->|Yes| a4
+  a3 -->|No| a8
+  a4 --> a5
+  a5 --> a6
+  a6 --> a7
+  a8 --> a9
+  a9 --> a10
+  a10 -->|Yes| a7
+  a10 -->|No| a11
+  classDef manual fill:#1A2028,stroke:#A9B1BB,color:#fff
+  classDef impl fill:#0A2744,stroke:#007FFF,stroke-width:3px,color:#fff
+  classDef sandbox fill:#101C2B,stroke:#007FFF,stroke-dasharray:6 4,color:#fff
+  classDef prop fill:#12171D,stroke:#737982,stroke-dasharray:6 4,color:#fff
+  classDef dec fill:#141A21,stroke:#fff,color:#fff
+  classDef start fill:#141A21,stroke:#A9B1BB,color:#fff
+  class a2,a4,a5,a6,a8,a9 manual
+  class a3,a10 dec
+  class a1,a7,a11 start

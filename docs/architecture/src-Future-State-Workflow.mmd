@@ -1,0 +1,52 @@
+%% SmartTriage911: Future-State Workflow (TO-BE)
+
+flowchart LR
+  subgraph L0["User"]
+    direction LR
+    b1["Digital intake (guided questions)"]
+    b3x["Re-prompt user to correct input"]
+    b9["Guidance and verified resources shown"]
+  end
+  subgraph L1["App: front end and logic"]
+    direction LR
+    b2["Structured data collection"]
+    b3{"Input valid?"}
+    b4["Keyword-rule triage (3 severity levels)"]
+    b5["IP location and nearest of 5 sample resources"]
+    b6{"Critical or unmatched input?"}
+  end
+  subgraph L2["Human oversight and responders"]
+    direction LR
+    b7["Human-in-the-loop review"]
+    b8["Hand-off to 911 or responders (simulated)"]
+    b10["Exception handling: manual entry, call 911"]
+  end
+  subgraph L3["Data, reporting and audit"]
+    direction LR
+    b11["Audit log of inputs, outputs and reviews"]
+    b12["Reporting and analytics"]
+  end
+  b1 --> b2
+  b2 --> b3
+  b3 -->|Yes| b4
+  b3 -->|No| b3x
+  b3x --> b1
+  b4 --> b5
+  b5 --> b6
+  b6 -->|Yes| b7
+  b6 -->|No| b9
+  b7 --> b8
+  b7 --> b12
+  b5 -.->|Lookup fails| b10
+  b10 -.-> b7
+  b4 -.-> b11
+  b11 -.-> b12
+  classDef manual fill:#1A2028,stroke:#A9B1BB,color:#fff
+  classDef impl fill:#0A2744,stroke:#007FFF,stroke-width:3px,color:#fff
+  classDef sandbox fill:#101C2B,stroke:#007FFF,stroke-dasharray:6 4,color:#fff
+  classDef prop fill:#12171D,stroke:#737982,stroke-dasharray:6 4,color:#fff
+  classDef dec fill:#141A21,stroke:#fff,color:#fff
+  classDef start fill:#141A21,stroke:#A9B1BB,color:#fff
+  class b4,b5 impl
+  class b1,b2,b3x,b7,b8,b9,b10,b11,b12 prop
+  class b3,b6 dec

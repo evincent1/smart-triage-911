@@ -1,0 +1,10 @@
+%% SmartTriage911: Current vs Future State
+flowchart LR
+  S0["Verbal report by phone, or ad hoc requests to other people"] --> T0["Intake: Digital intake: text menu built; guided questions proposed (IMPLEMENTED)"]
+  S1["Unstructured, spoken, often repeated"] --> T1["Structured data collection: Structured symptom and location fields (prototype: one free-text prompt) (PROPOSED)"]
+  S2["None; depends on the listener"] --> T2["Input validation: Validate and re-prompt before triage (PROPOSED)"]
+  S3["Manual handoffs between people"] --> T3["Automated workflow steps: Menu-driven flow: triage, nearest facility, simulated call routing (IMPLEMENTED)"]
+  S4["Human judgment only"] --> T4["Decision support: Keyword rules, three severity labels (not a model; unsafe for real use) (IMPLEMENTED)"]
+  S5["Dispatcher or responder"] --> T5["Human-in-the-loop review: Qualified review of critical and unmatched cases (PROPOSED)"]
+  S6["Retry, or ask others"] --> T6["Exception handling: Fallback to manual entry and a call-911 prompt (PROPOSED)"]
+  S7["None assumed"] --> T7["Reporting and auditability: Audit log and reporting (PROPOSED)"]
