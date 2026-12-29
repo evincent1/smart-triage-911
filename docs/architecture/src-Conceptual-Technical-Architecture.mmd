@@ -1,0 +1,45 @@
+%% SmartTriage911: Conceptual Technical Architecture
+flowchart TB
+  subgraph ZA["ACADEMIC PROOF OF CONCEPT (BUILT)"]
+    A0["User experience and frontend: Text menu in notebook (options 1 to 4)"]
+    A1["Identity and access management: No authentication or consent flow built"]
+    A2["Application and business logic: Python keyword-rule triage and menu logic"]
+    A3["API and integration: IP location lookup (third-party API call)"]
+    A4["Backend and data services: Five hard-coded sample resources in memory"]
+    A5["Cloud infrastructure: DataCamp DataLab notebook runtime"]
+    A6["Analytics and AI: Triage flow graph (NetworkX drawing)"]
+  end
+  subgraph ZB["PROPOSED DESIGN (NOT BUILT)"]
+    B0["User experience and frontend: Mobile app or responsive web (proposed)"]
+    B1["Identity and access management: Consent for location, access control, role-based access"]
+    B2["Application and business logic: Decision-support rules; unmatched input goes to human review"]
+    B3["API and integration: API gateway and services (FastAPI proposed)"]
+    B4["Backend and data services: Verified resource directory database (PostgreSQL proposed)"]
+    B5["Cloud infrastructure: Cloud hosting with monitoring (Microsoft Azure proposed)"]
+    B6["Analytics and AI: Reporting (Power BI proposed); AI only organizes intake, never lowers urgency"]
+  end
+  subgraph ZC["MONITORING AND HUMAN OVERSIGHT (PROPOSED)"]
+    C0["Qualified human review of flagged cases"]
+    C1["Audit logging of inputs, outputs and reviews"]
+    C2["Monitoring, alerting and security review"]
+    C3["Clinical and public safety expert review before any real use"]
+  end
+  A0 --> A1
+  A1 --> A2
+  A2 --> A3
+  A3 --> A4
+  A4 --> A5
+  A5 --> A6
+  B0 -.-> B1
+  B1 -.-> B2
+  B2 -.-> B3
+  B3 -.-> B4
+  B4 -.-> B5
+  B5 -.-> B6
+  classDef impl fill:#0A2744,stroke:#007FFF,color:#fff
+  classDef sandbox fill:#101C2B,stroke:#007FFF,stroke-dasharray:6 4,color:#fff
+  classDef prop fill:#12171D,stroke:#737982,stroke-dasharray:6 4,color:#fff
+  classDef none fill:#0B0E12,stroke:#3A424B,color:#777
+  class A0,A2,A3,A4,A5,A6 impl
+  class B0,B1,B2,B3,B4,B5,B6,C0,C1,C2,C3 prop
+  class A1 none
